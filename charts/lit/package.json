@@ -1,6 +1,6 @@
 {
   "name": "@risklab/charts-lit",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "type": "module",
   "description": "Lit adapter package for @risklab/charts.",
   "main": "dist/cjs/index.js",
@@ -33,7 +33,7 @@
     "dataviz",
     "risklab"
   ],
-  "author": "Ryan P. Walsh",
+  "author": "Ryan Walsh",
   "license": "Apache-2.0",
   "repository": {
     "type": "git",
@@ -48,7 +48,7 @@
     "access": "public"
   },
   "peerDependencies": {
-    "@risklab/charts": "1.0.1",
+    "@risklab/charts": "1.1.0",
     "lit": ">=3.0.0"
   },
   "devDependencies": {

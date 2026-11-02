@@ -1,6 +1,6 @@
 {
   "name": "@risklab/charts-vanilla",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "type": "module",
   "description": "Vanilla adapter package for @risklab/charts.",
   "main": "dist/cjs/index.js",
@@ -32,7 +32,7 @@
     "dataviz",
     "risklab"
   ],
-  "author": "Ryan P. Walsh",
+  "author": "Ryan Walsh",
   "license": "Apache-2.0",
   "repository": {
     "type": "git",
@@ -47,7 +47,7 @@
     "access": "public"
   },
   "peerDependencies": {
-    "@risklab/charts": "1.0.1"
+    "@risklab/charts": "1.1.0"
   },
   "devDependencies": {
     "@risklab/charts": "file:../..",

@@ -1,6 +1,6 @@
 {
     "name": "@risklab/charts",
-    "version": "1.0.1",
+    "version": "1.1.0",
     "type": "module",
     "private": false,
     "description": "Typed charting and visualization engine for analytical interfaces, operational dashboards, and data-heavy applications.",
@@ -249,7 +249,7 @@
         "dark-mode",
         "risklab"
     ],
-    "author": "Ryan P. Walsh",
+    "author": "Ryan Walsh",
     "license": "Apache-2.0",
     "repository": {
         "type": "git",
