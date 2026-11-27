@@ -2,11 +2,11 @@
 
 RiskLab Charts is the split-repo home for RiskLab's chart engine and adapter
 packages. This repo owns the public chart surfaces, theme bridges, and chart
-family taxonomy that back the live demos at `https://rpwalsh.github.io/`.
+family taxonomy that back the live demos at `https://devgrrl.github.io/rpwalsh.github.io/`.
 
 ![RiskLab Command chart catalog showing a live multi-series line chart with config JSON and SDK snippets](docs/screenshots/demo.png)
 
-Live demo: [rpwalsh.github.io/?view=all](https://rpwalsh.github.io/?view=all)
+Live demo: [devgrrl.github.io/rpwalsh.github.io/?view=all](https://devgrrl.github.io/rpwalsh.github.io/?view=all)
 
 ## Packages
 
@@ -38,7 +38,7 @@ The lane policy lives in [docs/chart-family-taxonomy.md](docs/chart-family-taxon
 
 ## Quick links
 
-- Live demos: `https://rpwalsh.github.io/`
+- Live demos: `https://devgrrl.github.io/rpwalsh.github.io/`
 - Getting started: [docs/getting-started.md](docs/getting-started.md)
 - Design-system guidance: [docs/design-system-integration.md](docs/design-system-integration.md)
 - Security reporting: [SECURITY.md](SECURITY.md)
